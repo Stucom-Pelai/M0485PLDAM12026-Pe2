@@ -46,7 +46,7 @@ public class ExamenRA2 {
                     mostrarInverso(equipo);
                     break;
                 case 4:
-                    calcularPorcentaje(equipo);
+                    //calcularPorcentaje(equipo);
                     break;
                 case 5:
                     System.out.println("Saliendo del programa");
